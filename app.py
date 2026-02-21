@@ -47,3 +47,7 @@ if __name__ == "__main__":
         porta = int(sys.argv[1])
 
     app.run(debug=True, port=porta)
+
+@app.route("/")
+def home():
+    return "Sistema distribuído está online!"
